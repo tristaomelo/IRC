@@ -1,0 +1,11 @@
+Exercicio 2:
+    O cliente ao fazer o comando "HELLOTO" no caso de não ter inserido o parametro "nome do cliente" fazia com que o servidor fosse a baixo.
+    a solução foi fazer no codigo do servidor uma verificacao da existência do parametro necessário. No caso  de não haver o parâmetro, é devolvida 
+    uma mensagem de erro.
+
+Exercicio 3:
+    O mesmo ERRO que do exercicio 2 foi encontrado no comando "IAM" sobre o qual se faz a mesma correção. Foi ainda corrigido no comando "IAM" 
+    a verificacao de registos com o mesmo nome. Devolvendo uma mensagem de erro em vez de apagar o cliente ja existente.
+    Foi ainda encontrado um erro no caso do cliente enviar apenas um "\n" como input message. Para resolver esse problema era necessario verificar 
+    o tamanho do msg_request e no caso do mesmo ter o tamanho "0" entao e necessario enviar logo uma mensagem de erro ao inves de ir ler o msg_request[TYPE]
+    que nao existe e que faz o servidor ir a baixo.
